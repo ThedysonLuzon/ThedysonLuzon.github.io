@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:51:12.186Z",
+  "updated": "2026-12-15T10:39:52.227Z",
   "login": "github-actions[bot]",
   "name": null,
   "repos": [
@@ -10,408 +10,408 @@
       "stars": 0,
       "forks": 0,
       "primaryLanguage": "Astro",
-      "pushedAt": "2026-12-01T03:40:07Z"
+      "pushedAt": "2026-12-08T02:51:13Z"
     }
   ],
   "contributions": [
     {
-      "repo": "lbockenstedt/tsa",
-      "pr": 53,
-      "title": "promote: dev -> qa (Add on-demand sample data loader/purge and remove footer storage label)",
-      "url": "https://github.com/lbockenstedt/tsa/pull/53",
-      "date": "2026-12-08T02:51:06Z",
+      "repo": "i-doll/rezless",
+      "pr": 965,
+      "title": "chore(main): release 0.17.0",
+      "url": "https://github.com/i-doll/rezless/pull/965",
+      "date": "2026-12-15T10:39:26Z",
       "status": "merged"
     },
     {
-      "repo": "solana-foundation/solana-verifiable-build",
-      "pr": 393,
-      "title": "Update Image Whitelist",
-      "url": "https://github.com/solana-foundation/solana-verifiable-build/pull/393",
-      "date": "2026-12-08T02:51:00Z",
-      "status": "merged"
-    },
-    {
-      "repo": "jinshuju/cli",
-      "pr": 143,
-      "title": "chore(main): release 0.35.0",
-      "url": "https://github.com/jinshuju/cli/pull/143",
-      "date": "2026-12-08T02:50:33Z",
-      "status": "merged"
-    },
-    {
-      "repo": "abov/courtconnect-ca",
-      "pr": 1304,
-      "title": "Export venues.json (2026-12-08, main 4f5bba8)",
-      "url": "https://github.com/abov/courtconnect-ca/pull/1304",
-      "date": "2026-12-08T02:50:45Z",
+      "repo": "Genomcore/inspire",
+      "pr": 241,
+      "title": "Sync main into release/2026-12-15",
+      "url": "https://github.com/Genomcore/inspire/pull/241",
+      "date": "2026-12-15T10:39:31Z",
       "status": "merged"
     },
     {
       "repo": "MarkusNeusinger/anyplot",
-      "pr": 19257,
-      "title": "feat(makie): implement bar-tornado-sensitivity",
-      "url": "https://github.com/MarkusNeusinger/anyplot/pull/19257",
-      "date": "2026-12-08T02:49:58Z",
+      "pr": 22171,
+      "title": "chore(chartjs): store re-score 86 for precision-recall (kept regen #22166)",
+      "url": "https://github.com/MarkusNeusinger/anyplot/pull/22171",
+      "date": "2026-12-15T10:39:26Z",
       "status": "merged"
     },
     {
-      "repo": "nbgallery/docker-images",
-      "pr": 87,
-      "title": "chore: sync to jupyter/base-notebook sha256:c7aa1ec2d1bef2f04bbd421a2e0430aeda5ba53763a4a63e9cd225ea94e37a9f",
-      "url": "https://github.com/nbgallery/docker-images/pull/87",
-      "date": "2026-12-08T02:50:19Z",
+      "repo": "MikroElektronika/mikrosdk_v2",
+      "pr": 912,
+      "title": "Merge branch merge_branch into master",
+      "url": "https://github.com/MikroElektronika/mikrosdk_v2/pull/912",
+      "date": "2026-12-15T10:39:19Z",
       "status": "merged"
     },
     {
-      "repo": "kan/pike",
-      "pr": 708,
-      "title": "Release for v0.77.1",
-      "url": "https://github.com/kan/pike/pull/708",
-      "date": "2026-12-08T02:50:16Z",
+      "repo": "stereosupersonic/podi",
+      "pr": 283,
+      "title": "fix: batch security dependency updates",
+      "url": "https://github.com/stereosupersonic/podi/pull/283",
+      "date": "2026-12-15T10:39:14Z",
       "status": "merged"
     },
     {
-      "repo": "clusterflick/scripts",
-      "pr": 1071,
-      "title": "Update title normalization test",
-      "url": "https://github.com/clusterflick/scripts/pull/1071",
-      "date": "2026-12-08T02:50:10Z",
+      "repo": "konafk/poring-planner",
+      "pr": 361,
+      "title": "Refresh data from the source sites",
+      "url": "https://github.com/konafk/poring-planner/pull/361",
+      "date": "2026-12-15T10:39:13Z",
       "status": "merged"
     },
     {
-      "repo": "pwgreco/kardigan",
-      "pr": 14,
-      "title": "chore(main): release 0.3.1",
-      "url": "https://github.com/pwgreco/kardigan/pull/14",
-      "date": "2026-12-08T02:49:47Z",
-      "status": "merged"
-    },
-    {
-      "repo": "meziantou/Meziantou.Framework",
-      "pr": 6139,
-      "title": "Update WebPlatform specification data and test suites",
-      "url": "https://github.com/meziantou/Meziantou.Framework/pull/6139",
-      "date": "2026-12-08T02:49:53Z",
-      "status": "merged"
-    },
-    {
-      "repo": "ENZYME-APD/tapir-archicad-automation",
-      "pr": 3688,
-      "title": "[5/6] Railing default node: handrail connection models",
-      "url": "https://github.com/ENZYME-APD/tapir-archicad-automation/pull/3688",
-      "date": "2026-12-08T02:47:12Z",
-      "status": "merged"
-    },
-    {
-      "repo": "Tyrone-cor/OpenGeoPH",
-      "pr": 1,
-      "title": "chore(main): release 0.2.0",
-      "url": "https://github.com/Tyrone-cor/OpenGeoPH/pull/1",
-      "date": "2026-12-08T02:39:31Z",
-      "status": "merged"
-    },
-    {
-      "repo": "victorassisalves/shipcraft-orchestrator",
-      "pr": 43,
-      "title": "chore(main): release shipcraft-orchestrator 0.7.0",
-      "url": "https://github.com/victorassisalves/shipcraft-orchestrator/pull/43",
-      "date": "2026-12-08T02:49:00Z",
-      "status": "merged"
-    },
-    {
-      "repo": "mulyosyahidin/apotek-pos-app",
-      "pr": 40,
-      "title": "Deploy production",
-      "url": "https://github.com/mulyosyahidin/apotek-pos-app/pull/40",
-      "date": "2026-12-08T02:49:14Z",
-      "status": "merged"
-    },
-    {
-      "repo": "Splinter3D/Splinter3D",
-      "pr": 205,
-      "title": "chore(release): 0.3.0-rc.6",
-      "url": "https://github.com/Splinter3D/Splinter3D/pull/205",
-      "date": "2026-12-08T02:48:55Z",
-      "status": "merged"
-    },
-    {
-      "repo": "octanejs/octane",
-      "pr": 3400,
-      "title": "Version Packages",
-      "url": "https://github.com/octanejs/octane/pull/3400",
-      "date": "2026-12-08T01:04:41Z",
-      "status": "merged"
-    },
-    {
-      "repo": "dfakkeldy/KinNoKiLabsSite",
-      "pr": 324,
-      "title": "chore(site): promote NS Marks web ec1292ebfa93",
-      "url": "https://github.com/dfakkeldy/KinNoKiLabsSite/pull/324",
-      "date": "2026-12-08T02:48:26Z",
-      "status": "merged"
-    },
-    {
-      "repo": "brianlzhou/benchmark-almanac",
-      "pr": 274,
-      "title": "New benchmarks and models to review",
-      "url": "https://github.com/brianlzhou/benchmark-almanac/pull/274",
-      "date": "2026-12-08T02:36:09Z",
-      "status": "merged"
-    },
-    {
-      "repo": "RoderAI/roder",
-      "pr": 308,
-      "title": "chore: prepare release",
-      "url": "https://github.com/RoderAI/roder/pull/308",
-      "date": "2026-12-08T02:48:19Z",
-      "status": "merged"
-    },
-    {
-      "repo": "MarkusNeusinger/anyplot",
-      "pr": 19256,
-      "title": "feat(chartjs): implement waveform-audio",
-      "url": "https://github.com/MarkusNeusinger/anyplot/pull/19256",
-      "date": "2026-12-08T02:47:14Z",
-      "status": "merged"
-    },
-    {
-      "repo": "mimiskelda/yggdrasil",
-      "pr": 78,
+      "repo": "infomiho/buzzstatic",
+      "pr": 63,
       "title": "chore: release main",
-      "url": "https://github.com/mimiskelda/yggdrasil/pull/78",
-      "date": "2026-12-08T02:47:05Z",
+      "url": "https://github.com/infomiho/buzzstatic/pull/63",
+      "date": "2026-12-15T10:38:55Z",
       "status": "merged"
     },
     {
-      "repo": "linabrihoum/cloud-job-board",
-      "pr": 102,
-      "title": "chore(data): daily job refresh 2026-12-08",
-      "url": "https://github.com/linabrihoum/cloud-job-board/pull/102",
-      "date": "2026-12-08T02:47:21Z",
+      "repo": "tanchu/dev-standards",
+      "pr": 29,
+      "title": "chore: release main",
+      "url": "https://github.com/tanchu/dev-standards/pull/29",
+      "date": "2026-12-15T10:38:56Z",
       "status": "merged"
     },
     {
-      "repo": "Ylianst/HTCommander",
-      "pr": 155,
-      "title": "Update desktop_updater artifacts for 0.2.6",
-      "url": "https://github.com/Ylianst/HTCommander/pull/155",
-      "date": "2026-12-07T23:03:13Z",
+      "repo": "202021042khj/tensei-plugin",
+      "pr": 19,
+      "title": "chore(main): release 0.7.0",
+      "url": "https://github.com/202021042khj/tensei-plugin/pull/19",
+      "date": "2026-12-15T10:38:52Z",
       "status": "merged"
     },
     {
-      "repo": "rtorcato/shared-docs",
-      "pr": 225,
+      "repo": "beautiful-orca/open_webview",
+      "pr": 10,
+      "title": "chore: update bundled curl",
+      "url": "https://github.com/beautiful-orca/open_webview/pull/10",
+      "date": "2026-12-15T10:39:05Z",
+      "status": "merged"
+    },
+    {
+      "repo": "WhyLisaWhy/SaltyBetBot",
+      "pr": 6259,
+      "title": "Update community personal match records",
+      "url": "https://github.com/WhyLisaWhy/SaltyBetBot/pull/6259",
+      "date": "2026-12-15T10:39:00Z",
+      "status": "merged"
+    },
+    {
+      "repo": "GaussianGuaicai/com.unity.pipeline",
+      "pr": 11,
+      "title": "chore: sync com.unity.pipeline 1.1.0",
+      "url": "https://github.com/GaussianGuaicai/com.unity.pipeline/pull/11",
+      "date": "2026-12-15T10:38:54Z",
+      "status": "merged"
+    },
+    {
+      "repo": "Sekai-World/sekai-viewer-reborn",
+      "pr": 829,
       "title": "chore(release): version packages",
-      "url": "https://github.com/rtorcato/shared-docs/pull/225",
-      "date": "2026-12-08T02:46:55Z",
+      "url": "https://github.com/Sekai-World/sekai-viewer-reborn/pull/829",
+      "date": "2026-12-15T10:38:41Z",
       "status": "merged"
     },
     {
-      "repo": "OdedTamir/sparksai-demo",
-      "pr": 938,
-      "title": "Demo PR 2: update activity (19 lines)",
-      "url": "https://github.com/OdedTamir/sparksai-demo/pull/938",
-      "date": "2026-12-08T02:46:18Z",
+      "repo": "IgorWarzocha/howaboua-agent-stuff",
+      "pr": 672,
+      "title": "Version Packages",
+      "url": "https://github.com/IgorWarzocha/howaboua-agent-stuff/pull/672",
+      "date": "2026-12-15T10:38:37Z",
       "status": "merged"
     },
     {
-      "repo": "Vinsmoke-Tech/dailyupdate",
-      "pr": 16116,
-      "title": "🔥 Changelog & Activity Summary",
-      "url": "https://github.com/Vinsmoke-Tech/dailyupdate/pull/16116",
-      "date": "2026-12-08T02:46:06Z",
-      "status": "merged"
-    },
-    {
-      "repo": "Verticopolis/components",
-      "pr": 200,
-      "title": "Release components 3.3.0",
-      "url": "https://github.com/Verticopolis/components/pull/200",
-      "date": "2026-12-08T02:46:00Z",
-      "status": "merged"
-    },
-    {
-      "repo": "ClickHouse/ClickBench",
-      "pr": 3899,
-      "title": "Automated results for clickhouse-web",
-      "url": "https://github.com/ClickHouse/ClickBench/pull/3899",
-      "date": "2026-12-08T02:45:41Z",
-      "status": "merged"
-    },
-    {
-      "repo": "zhaokai-mgzn/migao",
-      "pr": 9767,
-      "title": "chore(ci): flaky 台账滚动追加",
-      "url": "https://github.com/zhaokai-mgzn/migao/pull/9767",
-      "date": "2026-12-08T02:45:42Z",
-      "status": "merged"
-    },
-    {
-      "repo": "intigraph/shantytown",
-      "pr": 1131,
-      "title": "chore(main): release 0.37.0",
-      "url": "https://github.com/intigraph/shantytown/pull/1131",
-      "date": "2026-12-08T02:45:24Z",
-      "status": "merged"
-    },
-    {
-      "repo": "EricRobertCampbell/alberta-paleontological-society-website",
-      "pr": 299,
-      "title": "chore(main): release 1.224.0",
-      "url": "https://github.com/EricRobertCampbell/alberta-paleontological-society-website/pull/299",
-      "date": "2026-12-08T02:45:15Z",
-      "status": "merged"
-    },
-    {
-      "repo": "ehsanhajian/nodeprobe",
-      "pr": 73,
-      "title": "Refresh bundled Chainlist snapshot",
-      "url": "https://github.com/ehsanhajian/nodeprobe/pull/73",
-      "date": "2026-12-08T02:45:04Z",
-      "status": "merged"
-    },
-    {
-      "repo": "ClickHouse/ClickBench",
-      "pr": 3898,
-      "title": "Automated results for clickhouse-vortex-partitioned",
-      "url": "https://github.com/ClickHouse/ClickBench/pull/3898",
-      "date": "2026-12-08T02:45:10Z",
-      "status": "merged"
-    },
-    {
-      "repo": "Sykezzz/gamgui",
-      "pr": 140,
-      "title": "chore: bump GAM7 to v7.55.00",
-      "url": "https://github.com/Sykezzz/gamgui/pull/140",
-      "date": "2026-12-08T02:44:58Z",
-      "status": "merged"
-    },
-    {
-      "repo": "zacheryph/pi",
-      "pr": 317,
-      "title": "docs: update weekly changelogs",
-      "url": "https://github.com/zacheryph/pi/pull/317",
-      "date": "2026-12-08T02:44:53Z",
-      "status": "merged"
-    },
-    {
-      "repo": "jwmoss/owl",
-      "pr": 165,
-      "title": "feat(engines): update dependency mw00/project-maya to v1.2.7",
-      "url": "https://github.com/jwmoss/owl/pull/165",
-      "date": "2026-12-08T02:44:48Z",
-      "status": "merged"
-    },
-    {
-      "repo": "ENZYME-APD/tapir-archicad-automation",
-      "pr": 3703,
-      "title": "[6/6] Skylight X-axis mirroring keys; marker link state and hotlink group read",
-      "url": "https://github.com/ENZYME-APD/tapir-archicad-automation/pull/3703",
-      "date": "2026-12-08T02:42:17Z",
-      "status": "merged"
-    },
-    {
-      "repo": "BrightspaceUI/core",
-      "pr": 7785,
-      "title": "Updating vdiff goldens for PR 7784",
-      "url": "https://github.com/BrightspaceUI/core/pull/7785",
-      "date": "2026-12-08T02:44:45Z",
-      "status": "merged"
-    },
-    {
-      "repo": "Nickalus12/floorcraft",
-      "pr": 22,
-      "title": "chore(main): release 0.5.1",
-      "url": "https://github.com/Nickalus12/floorcraft/pull/22",
-      "date": "2026-12-08T02:44:32Z",
-      "status": "merged"
-    },
-    {
-      "repo": "miniaxolotl/grove",
-      "pr": 429,
-      "title": "chore(release): promote v1.12.6 to production",
-      "url": "https://github.com/miniaxolotl/grove/pull/429",
-      "date": "2026-12-08T01:48:24Z",
-      "status": "merged"
-    },
-    {
-      "repo": "ClickHouse/ClickBench",
-      "pr": 3897,
-      "title": "Automated results for clickhouse-vortex",
-      "url": "https://github.com/ClickHouse/ClickBench/pull/3897",
-      "date": "2026-12-08T02:44:29Z",
-      "status": "merged"
-    },
-    {
-      "repo": "spokvulcan/poker-planning",
-      "pr": 454,
-      "title": "chore(deps): refresh the lockfile",
-      "url": "https://github.com/spokvulcan/poker-planning/pull/454",
-      "date": "2026-12-08T02:44:26Z",
-      "status": "merged"
-    },
-    {
-      "repo": "kere-sifon/laptop-config",
-      "pr": 13,
-      "title": "Rotate patch rings (2026-12-08)",
-      "url": "https://github.com/kere-sifon/laptop-config/pull/13",
-      "date": "2026-12-08T02:44:29Z",
-      "status": "merged"
-    },
-    {
-      "repo": "nicholas-fedor/shoutrrr",
-      "pr": 2468,
-      "title": "docs(changelog): update changelog",
-      "url": "https://github.com/nicholas-fedor/shoutrrr/pull/2468",
-      "date": "2026-12-08T02:44:13Z",
-      "status": "merged"
-    },
-    {
-      "repo": "jwmoss/owl",
-      "pr": 164,
-      "title": "feat(engines): update https://huggingface.co/unsloth/qwen4-35b-a3b-gguf digest to 252c8a4",
-      "url": "https://github.com/jwmoss/owl/pull/164",
-      "date": "2026-12-08T02:44:12Z",
-      "status": "merged"
-    },
-    {
-      "repo": "ClickHouse/ClickBench",
-      "pr": 3896,
-      "title": "Automated results for clickhouse-parquet-partitioned",
-      "url": "https://github.com/ClickHouse/ClickBench/pull/3896",
-      "date": "2026-12-08T02:43:57Z",
-      "status": "merged"
-    },
-    {
-      "repo": "OdedTamir/sparksai-demo",
-      "pr": 937,
-      "title": "Demo PR 1: update activity (42 lines)",
-      "url": "https://github.com/OdedTamir/sparksai-demo/pull/937",
-      "date": "2026-12-08T02:43:57Z",
-      "status": "merged"
-    },
-    {
-      "repo": "rcbailey12/voidsworn",
-      "pr": 3272,
-      "title": "Issue 3267: Janitor: accept complete relays as proof (status.txt, renamed folders, excluded kinds, slot leftovers)",
-      "url": "https://github.com/rcbailey12/voidsworn/pull/3272",
-      "date": "2026-12-08T02:43:53Z",
+      "repo": "Kystverket/styrbord",
+      "pr": 495,
+      "title": "chore: release main",
+      "url": "https://github.com/Kystverket/styrbord/pull/495",
+      "date": "2026-12-15T10:38:20Z",
       "status": "merged"
     },
     {
       "repo": "MarkusNeusinger/anyplot",
-      "pr": 19255,
-      "title": "chore(makie): store re-score 84 for gantt-dependencies (kept regen #19253)",
-      "url": "https://github.com/MarkusNeusinger/anyplot/pull/19255",
-      "date": "2026-12-08T02:43:44Z",
+      "pr": 22165,
+      "title": "feat(chartjs): implement polar-basic",
+      "url": "https://github.com/MarkusNeusinger/anyplot/pull/22165",
+      "date": "2026-12-15T10:38:28Z",
       "status": "merged"
     },
     {
-      "repo": "bamr87/it-journey",
-      "pr": 983,
-      "title": "🧭 CMS: daily content improvements (review)",
-      "url": "https://github.com/bamr87/it-journey/pull/983",
-      "date": "2026-12-08T02:43:41Z",
+      "repo": "NexusFFXIV/DalamudRepo",
+      "pr": 359,
+      "title": "chore: refresh pluginmaster.json",
+      "url": "https://github.com/NexusFFXIV/DalamudRepo/pull/359",
+      "date": "2026-12-15T10:38:25Z",
+      "status": "merged"
+    },
+    {
+      "repo": "md1god/MDM1.org",
+      "pr": 586,
+      "title": "[hold] shift: improve apps/slide-pattern-studio.html",
+      "url": "https://github.com/md1god/MDM1.org/pull/586",
+      "date": "2026-12-15T10:38:14Z",
+      "status": "merged"
+    },
+    {
+      "repo": "infomiho/buzzstatic",
+      "pr": 62,
+      "title": "fix(server): refresh bundled Cloudflare IP ranges",
+      "url": "https://github.com/infomiho/buzzstatic/pull/62",
+      "date": "2026-12-15T10:38:03Z",
+      "status": "merged"
+    },
+    {
+      "repo": "amitkr79/walkloom",
+      "pr": 1,
+      "title": "Version Packages",
+      "url": "https://github.com/amitkr79/walkloom/pull/1",
+      "date": "2026-12-15T10:37:42Z",
+      "status": "merged"
+    },
+    {
+      "repo": "Les-Sherpas/overlord",
+      "pr": 145,
+      "title": "chore(main): release 10.21.0",
+      "url": "https://github.com/Les-Sherpas/overlord/pull/145",
+      "date": "2026-12-15T10:37:44Z",
+      "status": "merged"
+    },
+    {
+      "repo": "one-ea/Monolith",
+      "pr": 240,
+      "title": "chore(release): v2.13.0",
+      "url": "https://github.com/one-ea/Monolith/pull/240",
+      "date": "2026-12-15T10:37:13Z",
+      "status": "merged"
+    },
+    {
+      "repo": "MarkusNeusinger/anyplot",
+      "pr": 22163,
+      "title": "feat(chartjs): implement pp-basic",
+      "url": "https://github.com/MarkusNeusinger/anyplot/pull/22163",
+      "date": "2026-12-15T10:36:54Z",
+      "status": "merged"
+    },
+    {
+      "repo": "sbb-design-systems/lyne-angular",
+      "pr": 701,
+      "title": "chore(22.x): release 22.13.2",
+      "url": "https://github.com/sbb-design-systems/lyne-angular/pull/701",
+      "date": "2026-12-15T10:37:08Z",
+      "status": "merged"
+    },
+    {
+      "repo": "kohii/medi-xplorer",
+      "pr": 421,
+      "title": "Add new master data: iyakuhin 20261214",
+      "url": "https://github.com/kohii/medi-xplorer/pull/421",
+      "date": "2026-12-15T10:37:23Z",
+      "status": "merged"
+    },
+    {
+      "repo": "PedroMglo/Airflow-Management",
+      "pr": 319,
+      "title": "Corrigir a reconciliação e ativar o perfil PROD de Files",
+      "url": "https://github.com/PedroMglo/Airflow-Management/pull/319",
+      "date": "2026-12-15T10:37:14Z",
+      "status": "merged"
+    },
+    {
+      "repo": "nymtech/nym-vpn-client",
+      "pr": 7503,
+      "title": "Bump version to `v2026.18.0-beta.2` across all platforms",
+      "url": "https://github.com/nymtech/nym-vpn-client/pull/7503",
+      "date": "2026-12-15T10:37:10Z",
+      "status": "merged"
+    },
+    {
+      "repo": "jaylann/lanfermann-system",
+      "pr": 311,
+      "title": "chore(main): release 0.22.0",
+      "url": "https://github.com/jaylann/lanfermann-system/pull/311",
+      "date": "2026-12-15T10:36:56Z",
+      "status": "merged"
+    },
+    {
+      "repo": "vscode-restclient/vscode-restclient",
+      "pr": 143,
+      "title": "chore(master): release 3.0.1",
+      "url": "https://github.com/vscode-restclient/vscode-restclient/pull/143",
+      "date": "2026-12-15T10:36:38Z",
+      "status": "merged"
+    },
+    {
+      "repo": "MarkusNeusinger/anyplot",
+      "pr": 22164,
+      "title": "feat(chartjs): implement polar-bar",
+      "url": "https://github.com/MarkusNeusinger/anyplot/pull/22164",
+      "date": "2026-12-15T10:36:45Z",
+      "status": "merged"
+    },
+    {
+      "repo": "AZX-PBC-OSS/tors",
+      "pr": 447,
+      "title": "chore(main): release 0.26.0",
+      "url": "https://github.com/AZX-PBC-OSS/tors/pull/447",
+      "date": "2026-12-15T10:36:18Z",
+      "status": "merged"
+    },
+    {
+      "repo": "homelab-alpha/kairos",
+      "pr": 180,
+      "title": "chore(release): v0.5.0",
+      "url": "https://github.com/homelab-alpha/kairos/pull/180",
+      "date": "2026-12-15T10:36:25Z",
+      "status": "merged"
+    },
+    {
+      "repo": "Castro-Media/Analysis",
+      "pr": 12209,
+      "title": "Automated pipeline run",
+      "url": "https://github.com/Castro-Media/Analysis/pull/12209",
+      "date": "2026-12-15T10:36:32Z",
+      "status": "merged"
+    },
+    {
+      "repo": "bx-shef/b24-js-sdk",
+      "pr": 273,
+      "title": "chore(main): release 3.5.0",
+      "url": "https://github.com/bx-shef/b24-js-sdk/pull/273",
+      "date": "2026-12-15T10:36:14Z",
+      "status": "merged"
+    },
+    {
+      "repo": "MarkusNeusinger/anyplot",
+      "pr": 22162,
+      "title": "feat(chartjs): implement point-and-figure-basic",
+      "url": "https://github.com/MarkusNeusinger/anyplot/pull/22162",
+      "date": "2026-12-15T10:36:07Z",
+      "status": "merged"
+    },
+    {
+      "repo": "ballerina-platform/ballerina-vscode",
+      "pr": 1714,
+      "title": "Automatic Sync: Merge changes from 6.0.x to main",
+      "url": "https://github.com/ballerina-platform/ballerina-vscode/pull/1714",
+      "date": "2026-12-15T10:35:53Z",
+      "status": "merged"
+    },
+    {
+      "repo": "ika100-demo/taskboard48-gitops",
+      "pr": 7,
+      "title": "chore(dev): pin taskboard48-web to sha-76c5f3180a0229c2e2ad895aed397d1cdce6eeb3",
+      "url": "https://github.com/ika100-demo/taskboard48-gitops/pull/7",
+      "date": "2026-12-15T10:35:46Z",
+      "status": "merged"
+    },
+    {
+      "repo": "drshade/linguist",
+      "pr": 40,
+      "title": "sync: upstream github-linguist definitions (v0.2.1)",
+      "url": "https://github.com/drshade/linguist/pull/40",
+      "date": "2026-12-15T10:35:31Z",
+      "status": "merged"
+    },
+    {
+      "repo": "yuma-seno/atomaton",
+      "pr": 1458,
+      "title": "Dashboard: favicon を承認済み v5 の a マークに差し替える",
+      "url": "https://github.com/yuma-seno/atomaton/pull/1458",
+      "date": "2026-12-15T10:35:24Z",
+      "status": "merged"
+    },
+    {
+      "repo": "shakenfist/shakenfist",
+      "pr": 5299,
+      "title": "Fix issue #5282",
+      "url": "https://github.com/shakenfist/shakenfist/pull/5299",
+      "date": "2026-12-15T10:35:30Z",
+      "status": "merged"
+    },
+    {
+      "repo": "kith-town/kith-town",
+      "pr": 197,
+      "title": "chore: version packages",
+      "url": "https://github.com/kith-town/kith-town/pull/197",
+      "date": "2026-12-15T10:35:32Z",
+      "status": "merged"
+    },
+    {
+      "repo": "lferrarotti74/mail-relay-knife",
+      "pr": 15,
+      "title": "Sync dev into main",
+      "url": "https://github.com/lferrarotti74/mail-relay-knife/pull/15",
+      "date": "2026-12-15T10:35:29Z",
+      "status": "merged"
+    },
+    {
+      "repo": "FRFlo/skills",
+      "pr": 5,
+      "title": "chore: actualiser les skills depuis leurs sources",
+      "url": "https://github.com/FRFlo/skills/pull/5",
+      "date": "2026-12-15T10:35:24Z",
+      "status": "merged"
+    },
+    {
+      "repo": "MarkusNeusinger/anyplot",
+      "pr": 22161,
+      "title": "feat(chartjs): implement polar-scatter",
+      "url": "https://github.com/MarkusNeusinger/anyplot/pull/22161",
+      "date": "2026-12-15T10:34:50Z",
+      "status": "merged"
+    },
+    {
+      "repo": "madonchik123/SteamInRust",
+      "pr": 176,
+      "title": "chore(main): release 0.18.1",
+      "url": "https://github.com/madonchik123/SteamInRust/pull/176",
+      "date": "2026-12-15T10:35:05Z",
+      "status": "merged"
+    },
+    {
+      "repo": "n8n-io/nod",
+      "pr": 2297,
+      "title": "chore(release): Nod desktop 0.10.17",
+      "url": "https://github.com/n8n-io/nod/pull/2297",
+      "date": "2026-12-15T10:35:13Z",
+      "status": "merged"
+    },
+    {
+      "repo": "ateeducacion/wp-formacion",
+      "pr": 131,
+      "title": "chore(deps): update agent skills",
+      "url": "https://github.com/ateeducacion/wp-formacion/pull/131",
+      "date": "2026-12-15T10:35:12Z",
+      "status": "merged"
+    },
+    {
+      "repo": "pountzas/plix_tv",
+      "pr": 337,
+      "title": "chore(main): release desktop 0.4.0",
+      "url": "https://github.com/pountzas/plix_tv/pull/337",
+      "date": "2026-12-15T10:34:48Z",
+      "status": "merged"
+    },
+    {
+      "repo": "SchweizerischeBundesbahnen/DAS",
+      "pr": 3254,
+      "title": "chore(main): release das-admin-tool 0.9.0",
+      "url": "https://github.com/SchweizerischeBundesbahnen/DAS/pull/3254",
+      "date": "2026-12-15T10:34:27Z",
+      "status": "merged"
+    },
+    {
+      "repo": "sandmhan/caskhead",
+      "pr": 139,
+      "title": "Save private collectible sets with revision-checked bottle links (#14)",
+      "url": "https://github.com/sandmhan/caskhead/pull/139",
+      "date": "2026-12-15T10:34:39Z",
       "status": "merged"
     }
   ]
