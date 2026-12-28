@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:33:04.759Z",
+  "updated": "2026-12-28T23:14:54.030Z",
   "login": "github-actions[bot]",
   "name": null,
   "repos": [
@@ -10,408 +10,408 @@
       "stars": 0,
       "forks": 0,
       "primaryLanguage": "Astro",
-      "pushedAt": "2026-12-15T10:39:53Z"
+      "pushedAt": "2026-12-21T21:33:06Z"
     }
   ],
   "contributions": [
     {
-      "repo": "lbockenstedt/lm",
-      "pr": 2828,
-      "title": "promote: dev -> qa (#2826: Refresh agents missed by startup OS checks (#2826))",
-      "url": "https://github.com/lbockenstedt/lm/pull/2828",
-      "date": "2026-12-21T21:32:57Z",
-      "status": "merged"
-    },
-    {
-      "repo": "kacper-jar/mcup-locker-file",
-      "pr": 1988,
-      "title": "Update Fabric 1.19",
-      "url": "https://github.com/kacper-jar/mcup-locker-file/pull/1988",
-      "date": "2026-12-21T21:32:55Z",
-      "status": "merged"
-    },
-    {
-      "repo": "aminvakil/google-ip-list",
-      "pr": 614,
-      "title": "Automatic Crawl",
-      "url": "https://github.com/aminvakil/google-ip-list/pull/614",
-      "date": "2026-12-21T21:32:44Z",
-      "status": "merged"
-    },
-    {
-      "repo": "nchang90/agentic-devops-updates",
-      "pr": 204,
-      "title": "[Copilot release digest] refresh App, CLI, SDK, Spec Kit, and Agentic Workflows release digest",
-      "url": "https://github.com/nchang90/agentic-devops-updates/pull/204",
-      "date": "2026-12-21T21:32:38Z",
-      "status": "merged"
-    },
-    {
-      "repo": "kacper-jar/mcup-locker-file",
-      "pr": 1987,
-      "title": "Update Fabric 1.19.1",
-      "url": "https://github.com/kacper-jar/mcup-locker-file/pull/1987",
-      "date": "2026-12-21T21:32:29Z",
-      "status": "merged"
-    },
-    {
-      "repo": "nchang90/agentic-devops-updates",
+      "repo": "juherr/awesome-ev-charging",
       "pr": 203,
-      "title": "[Agentic DevOps digest] refresh Agentic DevOps updates digest",
-      "url": "https://github.com/nchang90/agentic-devops-updates/pull/203",
-      "date": "2026-12-21T21:32:24Z",
+      "title": "chore(data): monthly listing refresh",
+      "url": "https://github.com/juherr/awesome-ev-charging/pull/203",
+      "date": "2026-12-28T23:14:28Z",
       "status": "merged"
     },
     {
-      "repo": "kacper-jar/mcup-locker-file",
-      "pr": 1986,
-      "title": "Update Fabric 1.19.2",
-      "url": "https://github.com/kacper-jar/mcup-locker-file/pull/1986",
-      "date": "2026-12-21T21:32:17Z",
+      "repo": "GatherPress/gatherpress",
+      "pr": 3280,
+      "title": "Update hook docs automatically",
+      "url": "https://github.com/GatherPress/gatherpress/pull/3280",
+      "date": "2026-12-28T23:14:19Z",
       "status": "merged"
     },
     {
-      "repo": "AidanWright/nixy-apps",
-      "pr": 140,
-      "title": "chore: update claude-desktop to 19.39161.7",
-      "url": "https://github.com/AidanWright/nixy-apps/pull/140",
-      "date": "2026-12-21T21:32:14Z",
+      "repo": "cmglezpdev/dogear",
+      "pr": 77,
+      "title": "chore(main): release 0.5.0",
+      "url": "https://github.com/cmglezpdev/dogear/pull/77",
+      "date": "2026-12-28T23:14:09Z",
       "status": "merged"
     },
     {
-      "repo": "throw-if-null/yesteryear",
-      "pr": 244,
-      "title": "Update the visual baselines on test/a11y-states",
-      "url": "https://github.com/throw-if-null/yesteryear/pull/244",
-      "date": "2026-12-21T21:32:07Z",
+      "repo": "IndrikBoreale/bookforge",
+      "pr": 544,
+      "title": "Release v1.21.0",
+      "url": "https://github.com/IndrikBoreale/bookforge/pull/544",
+      "date": "2026-12-28T23:14:20Z",
       "status": "merged"
     },
     {
-      "repo": "kacper-jar/mcup-locker-file",
-      "pr": 1985,
-      "title": "Update Fabric 1.19.3",
-      "url": "https://github.com/kacper-jar/mcup-locker-file/pull/1985",
-      "date": "2026-12-21T21:32:05Z",
+      "repo": "joshyorko/josh-room",
+      "pr": 271,
+      "title": "chore(release): prepare v1.0.11",
+      "url": "https://github.com/joshyorko/josh-room/pull/271",
+      "date": "2026-12-28T23:13:20Z",
       "status": "merged"
     },
     {
-      "repo": "ramonloganjr/healthwatch",
-      "pr": 11,
-      "title": "Data refresh 2026-12-21",
-      "url": "https://github.com/ramonloganjr/healthwatch/pull/11",
-      "date": "2026-12-21T21:32:05Z",
+      "repo": "nakita628/void-creator",
+      "pr": 40,
+      "title": "chore: bump version",
+      "url": "https://github.com/nakita628/void-creator/pull/40",
+      "date": "2026-12-28T23:14:15Z",
       "status": "merged"
     },
     {
-      "repo": "kacper-jar/mcup-locker-file",
-      "pr": 1984,
-      "title": "Update Fabric 1.19.4",
-      "url": "https://github.com/kacper-jar/mcup-locker-file/pull/1984",
-      "date": "2026-12-21T21:31:49Z",
+      "repo": "vibeunion/supacloud",
+      "pr": 3617,
+      "title": "build(cli): sync published compiler dependency",
+      "url": "https://github.com/vibeunion/supacloud/pull/3617",
+      "date": "2026-12-28T23:13:59Z",
       "status": "merged"
     },
     {
-      "repo": "estebancobo-dot/novedades-discos",
-      "pr": 170,
-      "title": "Publicación automática de claude/discografia-country-rock-web-a98s2b",
-      "url": "https://github.com/estebancobo-dot/novedades-discos/pull/170",
-      "date": "2026-12-21T21:31:50Z",
+      "repo": "aaaristo/rondine",
+      "pr": 5,
+      "title": "chore: release v0.0.4",
+      "url": "https://github.com/aaaristo/rondine/pull/5",
+      "date": "2026-12-28T23:13:53Z",
       "status": "merged"
     },
     {
-      "repo": "sircharlo/meeting-media-manager",
-      "pr": 11627,
-      "title": "chore: auto-update enabled languages from Crowdin progress",
-      "url": "https://github.com/sircharlo/meeting-media-manager/pull/11627",
-      "date": "2026-12-21T21:31:30Z",
-      "status": "merged"
-    },
-    {
-      "repo": "kacper-jar/mcup-locker-file",
-      "pr": 1983,
-      "title": "Update Fabric 1.20",
-      "url": "https://github.com/kacper-jar/mcup-locker-file/pull/1983",
-      "date": "2026-12-21T21:31:32Z",
-      "status": "merged"
-    },
-    {
-      "repo": "maciejparol/ha-echarts-card",
-      "pr": 108,
-      "title": "docs: Name v0.13.0 in the README",
-      "url": "https://github.com/maciejparol/ha-echarts-card/pull/108",
-      "date": "2026-12-21T21:31:32Z",
-      "status": "merged"
-    },
-    {
-      "repo": "matomo-org/plugin-MarketingCampaignsReporting",
-      "pr": 315,
-      "title": "Bump version to 6.1.5 for updated translations",
-      "url": "https://github.com/matomo-org/plugin-MarketingCampaignsReporting/pull/315",
-      "date": "2026-12-21T21:31:31Z",
-      "status": "merged"
-    },
-    {
-      "repo": "corekraft/kore",
-      "pr": 8163,
-      "title": "chore(main): release 0.83.0",
-      "url": "https://github.com/corekraft/kore/pull/8163",
-      "date": "2026-12-21T21:31:18Z",
-      "status": "merged"
-    },
-    {
-      "repo": "kacper-jar/mcup-locker-file",
-      "pr": 1982,
-      "title": "Update Fabric 1.20.1",
-      "url": "https://github.com/kacper-jar/mcup-locker-file/pull/1982",
-      "date": "2026-12-21T21:31:18Z",
-      "status": "merged"
-    },
-    {
-      "repo": "airflech/engram",
-      "pr": 27,
-      "title": "chore(main): release 1.3.0",
-      "url": "https://github.com/airflech/engram/pull/27",
-      "date": "2026-12-21T21:30:25Z",
-      "status": "merged"
-    },
-    {
-      "repo": "openclaw/kitchen-sink",
-      "pr": 182,
-      "title": "Update OpenClaw fixture dependencies",
-      "url": "https://github.com/openclaw/kitchen-sink/pull/182",
-      "date": "2026-12-21T21:31:09Z",
-      "status": "merged"
-    },
-    {
-      "repo": "kacper-jar/mcup-locker-file",
-      "pr": 1981,
-      "title": "Update Fabric 1.20.2",
-      "url": "https://github.com/kacper-jar/mcup-locker-file/pull/1981",
-      "date": "2026-12-21T21:31:04Z",
+      "repo": "byarcadia-app/foundation",
+      "pr": 809,
+      "title": "chore(release): version packages",
+      "url": "https://github.com/byarcadia-app/foundation/pull/809",
+      "date": "2026-12-28T23:13:45Z",
       "status": "merged"
     },
     {
       "repo": "nbgallery/docker-images",
-      "pr": 90,
-      "title": "chore: sync to jupyter/base-notebook sha256:ad243c8960d668dc79c0bc649b52d17ef495de1b1863edb5343f943da1b059c9",
-      "url": "https://github.com/nbgallery/docker-images/pull/90",
-      "date": "2026-12-21T21:31:04Z",
+      "pr": 93,
+      "title": "chore: sync to jupyter/base-notebook sha256:2bd1df600dabe6a33eef6484c39f0ced6583fe088bbe67a7dfd31c3ca91309c2",
+      "url": "https://github.com/nbgallery/docker-images/pull/93",
+      "date": "2026-12-28T23:13:40Z",
       "status": "merged"
     },
     {
-      "repo": "niclas-ahden/claude-code-nix",
-      "pr": 366,
-      "title": "chore: update claude-code to version 2.1.354",
-      "url": "https://github.com/niclas-ahden/claude-code-nix/pull/366",
-      "date": "2026-12-21T21:31:01Z",
+      "repo": "haydenbleasel/files-sdk",
+      "pr": 202,
+      "title": "Version Packages",
+      "url": "https://github.com/haydenbleasel/files-sdk/pull/202",
+      "date": "2026-12-28T23:13:26Z",
       "status": "merged"
     },
     {
-      "repo": "MarkusNeusinger/anyplot",
-      "pr": 22815,
-      "title": "feat(seaborn): implement dendrogram-radial",
-      "url": "https://github.com/MarkusNeusinger/anyplot/pull/22815",
-      "date": "2026-12-21T21:31:00Z",
+      "repo": "openbudgetfun/openbudget",
+      "pr": 604,
+      "title": "chore(release): prepare release",
+      "url": "https://github.com/openbudgetfun/openbudget/pull/604",
+      "date": "2026-12-28T23:12:59Z",
       "status": "merged"
     },
     {
-      "repo": "deniskelin/MintyFlow",
-      "pr": 308,
-      "title": "chore(main): release 2.3.1",
-      "url": "https://github.com/deniskelin/MintyFlow/pull/308",
-      "date": "2026-12-21T21:30:20Z",
+      "repo": "threlte/threlte",
+      "pr": 1908,
+      "title": "Version Packages",
+      "url": "https://github.com/threlte/threlte/pull/1908",
+      "date": "2026-12-28T23:12:57Z",
       "status": "merged"
     },
     {
-      "repo": "DefectDojo/django-DefectDojo",
-      "pr": 17270,
-      "title": "Release: Merge release into master from: release/merge-dev-into-master-3.6.200",
-      "url": "https://github.com/DefectDojo/django-DefectDojo/pull/17270",
-      "date": "2026-12-21T21:26:48Z",
+      "repo": "kitta81/json-formatter-cli",
+      "pr": 26,
+      "title": "chore(main): release json-formatter-cli 0.9.0",
+      "url": "https://github.com/kitta81/json-formatter-cli/pull/26",
+      "date": "2026-12-28T23:10:20Z",
       "status": "merged"
     },
     {
-      "repo": "kacper-jar/mcup-locker-file",
-      "pr": 1980,
-      "title": "Update Fabric 1.20.3",
-      "url": "https://github.com/kacper-jar/mcup-locker-file/pull/1980",
-      "date": "2026-12-21T21:30:25Z",
+      "repo": "kitta81/bill-splitter",
+      "pr": 13,
+      "title": "chore(main): release bill-splitter 0.4.0",
+      "url": "https://github.com/kitta81/bill-splitter/pull/13",
+      "date": "2026-12-28T23:10:32Z",
       "status": "merged"
     },
     {
-      "repo": "matomo-org/plugin-Slack",
-      "pr": 119,
-      "title": "Bump version to 6.0.8 for updated translations",
-      "url": "https://github.com/matomo-org/plugin-Slack/pull/119",
-      "date": "2026-12-21T21:30:23Z",
+      "repo": "kitta81/dice-roller",
+      "pr": 16,
+      "title": "chore(main): release dice-roller 0.4.0",
+      "url": "https://github.com/kitta81/dice-roller/pull/16",
+      "date": "2026-12-28T23:10:35Z",
       "status": "merged"
     },
     {
-      "repo": "yuma-seno/atomaton",
-      "pr": 2013,
-      "title": "release: declare 0.45.20",
-      "url": "https://github.com/yuma-seno/atomaton/pull/2013",
-      "date": "2026-12-21T21:30:18Z",
+      "repo": "kitta81/age-calculator",
+      "pr": 25,
+      "title": "chore(main): release age-calculator 0.6.0",
+      "url": "https://github.com/kitta81/age-calculator/pull/25",
+      "date": "2026-12-28T23:10:29Z",
       "status": "merged"
     },
     {
-      "repo": "matomo-org/plugin-SecurityInfo",
-      "pr": 161,
-      "title": "Bump version to 6.0.7 for updated translations",
-      "url": "https://github.com/matomo-org/plugin-SecurityInfo/pull/161",
-      "date": "2026-12-21T21:30:15Z",
+      "repo": "linabrihoum/cloud-job-board",
+      "pr": 123,
+      "title": "chore(data): daily job refresh 2026-12-28",
+      "url": "https://github.com/linabrihoum/cloud-job-board/pull/123",
+      "date": "2026-12-28T23:10:16Z",
       "status": "merged"
     },
     {
-      "repo": "astral-sh/astral-codec",
-      "pr": 456,
-      "title": "Release 0.0.22",
-      "url": "https://github.com/astral-sh/astral-codec/pull/456",
-      "date": "2026-12-21T21:30:05Z",
-      "status": "merged"
-    },
-    {
-      "repo": "kacper-jar/mcup-locker-file",
-      "pr": 1979,
-      "title": "Update Fabric 1.20.4",
-      "url": "https://github.com/kacper-jar/mcup-locker-file/pull/1979",
-      "date": "2026-12-21T21:30:09Z",
-      "status": "merged"
-    },
-    {
-      "repo": "Kiriketsuki/raktar-code",
-      "pr": 55,
-      "title": "docs(git-checkpoints-spec): Write the Git and checkpoints spec for Slice 1",
-      "url": "https://github.com/Kiriketsuki/raktar-code/pull/55",
-      "date": "2026-12-21T21:29:47Z",
-      "status": "merged"
-    },
-    {
-      "repo": "mhidalgo-lab/livesearch-bridge",
-      "pr": 34,
-      "title": "chore(release): version packages",
-      "url": "https://github.com/mhidalgo-lab/livesearch-bridge/pull/34",
-      "date": "2026-12-21T21:30:08Z",
-      "status": "merged"
-    },
-    {
-      "repo": "matomo-org/plugin-LogViewer",
-      "pr": 179,
-      "title": "Bump version to 6.0.8 for updated translations",
-      "url": "https://github.com/matomo-org/plugin-LogViewer/pull/179",
-      "date": "2026-12-21T21:30:03Z",
-      "status": "merged"
-    },
-    {
-      "repo": "crtsh/ctsubmit",
-      "pr": 729,
-      "title": "Dependency Update",
-      "url": "https://github.com/crtsh/ctsubmit/pull/729",
-      "date": "2026-12-21T21:30:01Z",
-      "status": "merged"
-    },
-    {
-      "repo": "Kiriketsuki/raktar-code",
-      "pr": 54,
-      "title": "docs(provider-engine-spec): Write the Provider engine spec for Slice 1",
-      "url": "https://github.com/Kiriketsuki/raktar-code/pull/54",
-      "date": "2026-12-21T21:29:19Z",
-      "status": "merged"
-    },
-    {
-      "repo": "Kiriketsuki/raktar-code",
-      "pr": 53,
-      "title": "docs(provider-onboarding-spec): Write the Provider onboarding spec for Slice 1",
-      "url": "https://github.com/Kiriketsuki/raktar-code/pull/53",
-      "date": "2026-12-21T21:28:53Z",
-      "status": "merged"
-    },
-    {
-      "repo": "Harlan144/Agents4Bio",
-      "pr": 2595,
-      "title": "Update trusted claim verifications",
-      "url": "https://github.com/Harlan144/Agents4Bio/pull/2595",
-      "date": "2026-12-21T21:29:56Z",
-      "status": "merged"
-    },
-    {
-      "repo": "kacper-jar/mcup-locker-file",
-      "pr": 1978,
-      "title": "Update Fabric 1.20.5",
-      "url": "https://github.com/kacper-jar/mcup-locker-file/pull/1978",
-      "date": "2026-12-21T21:29:53Z",
-      "status": "merged"
-    },
-    {
-      "repo": "mhidalgo-lab/mirakl-bridge",
-      "pr": 51,
-      "title": "chore(release): version packages",
-      "url": "https://github.com/mhidalgo-lab/mirakl-bridge/pull/51",
-      "date": "2026-12-21T21:29:43Z",
-      "status": "merged"
-    },
-    {
-      "repo": "matomo-org/plugin-Provider",
-      "pr": 119,
-      "title": "Bump version to 6.0.7 for updated translations",
-      "url": "https://github.com/matomo-org/plugin-Provider/pull/119",
-      "date": "2026-12-21T21:29:36Z",
-      "status": "merged"
-    },
-    {
-      "repo": "lumbar-spine-support/jellyfin-haptic-player",
-      "pr": 104,
-      "title": "chore: release HAPPY DG-Lab relay v1.1.5",
-      "url": "https://github.com/lumbar-spine-support/jellyfin-haptic-player/pull/104",
-      "date": "2026-12-21T21:29:04Z",
-      "status": "merged"
-    },
-    {
-      "repo": "matomo-org/plugin-CustomVariables",
-      "pr": 188,
-      "title": "Bump version to 6.0.6 for updated translations",
-      "url": "https://github.com/matomo-org/plugin-CustomVariables/pull/188",
-      "date": "2026-12-21T21:29:31Z",
-      "status": "merged"
-    },
-    {
-      "repo": "kacper-jar/mcup-locker-file",
-      "pr": 1977,
-      "title": "Update Fabric 1.20.6",
-      "url": "https://github.com/kacper-jar/mcup-locker-file/pull/1977",
-      "date": "2026-12-21T21:29:24Z",
-      "status": "merged"
-    },
-    {
-      "repo": "conao3/rust-awscli",
+      "repo": "kitta81/random-picker",
       "pr": 42,
-      "title": "Move the reference AWS CLI to 2.44.6",
-      "url": "https://github.com/conao3/rust-awscli/pull/42",
-      "date": "2026-12-21T21:29:24Z",
+      "title": "chore(main): release random-picker 0.10.0",
+      "url": "https://github.com/kitta81/random-picker/pull/42",
+      "date": "2026-12-28T23:10:17Z",
       "status": "merged"
     },
     {
-      "repo": "aitoroses/telar-guild",
-      "pr": 471,
-      "title": "chore(main): release 0.73.0",
-      "url": "https://github.com/aitoroses/telar-guild/pull/471",
-      "date": "2026-12-21T21:28:55Z",
+      "repo": "indrasvat/vicaya",
+      "pr": 62,
+      "title": "chore(main): release 1.5.3",
+      "url": "https://github.com/indrasvat/vicaya/pull/62",
+      "date": "2026-12-28T23:12:12Z",
       "status": "merged"
     },
     {
-      "repo": "kacper-jar/mcup-locker-file",
-      "pr": 1976,
-      "title": "Update Fabric 1.21",
-      "url": "https://github.com/kacper-jar/mcup-locker-file/pull/1976",
-      "date": "2026-12-21T21:29:07Z",
+      "repo": "gfargo/tSoundKit",
+      "pr": 189,
+      "title": "chore(main): release 0.35.0",
+      "url": "https://github.com/gfargo/tSoundKit/pull/189",
+      "date": "2026-12-28T23:11:55Z",
       "status": "merged"
     },
     {
-      "repo": "matomo-org/plugin-TreemapVisualization",
-      "pr": 149,
-      "title": "Bump version to 6.0.4 for updated translations",
-      "url": "https://github.com/matomo-org/plugin-TreemapVisualization/pull/149",
-      "date": "2026-12-21T21:28:56Z",
+      "repo": "JavierCornejoLeal/scrollframe",
+      "pr": 77,
+      "title": "chore: version packages",
+      "url": "https://github.com/JavierCornejoLeal/scrollframe/pull/77",
+      "date": "2026-12-28T23:12:08Z",
+      "status": "merged"
+    },
+    {
+      "repo": "albertdugba/the-engineering-index",
+      "pr": 23,
+      "title": "Write-up: Meta: Accelerating Meta’s Migration to Post-Quantum Cryptography",
+      "url": "https://github.com/albertdugba/the-engineering-index/pull/23",
+      "date": "2026-12-28T23:11:58Z",
+      "status": "merged"
+    },
+    {
+      "repo": "one-ea/Monolith",
+      "pr": 256,
+      "title": "chore(release): v3.2.0",
+      "url": "https://github.com/one-ea/Monolith/pull/256",
+      "date": "2026-12-28T23:11:36Z",
+      "status": "merged"
+    },
+    {
+      "repo": "kitta81/unit-converter",
+      "pr": 61,
+      "title": "chore(main): release unit-converter 0.14.0",
+      "url": "https://github.com/kitta81/unit-converter/pull/61",
+      "date": "2026-12-28T23:10:08Z",
+      "status": "merged"
+    },
+    {
+      "repo": "storytold/artcraft-services",
+      "pr": 1430,
+      "title": "chore: update Craft Launcher and app release versions",
+      "url": "https://github.com/storytold/artcraft-services/pull/1430",
+      "date": "2026-12-28T23:11:25Z",
+      "status": "merged"
+    },
+    {
+      "repo": "kitta81/color-converter",
+      "pr": 32,
+      "title": "chore(main): release color-converter 0.7.0",
+      "url": "https://github.com/kitta81/color-converter/pull/32",
+      "date": "2026-12-28T23:10:25Z",
+      "status": "merged"
+    },
+    {
+      "repo": "kitta81/world-clock",
+      "pr": 3,
+      "title": "chore(main): release world-clock 0.2.0",
+      "url": "https://github.com/kitta81/world-clock/pull/3",
+      "date": "2026-12-28T23:10:37Z",
+      "status": "merged"
+    },
+    {
+      "repo": "OdedTamir/sparksai-demo",
+      "pr": 1056,
+      "title": "Demo PR 2: update activity (594 lines)",
+      "url": "https://github.com/OdedTamir/sparksai-demo/pull/1056",
+      "date": "2026-12-28T23:11:41Z",
+      "status": "merged"
+    },
+    {
+      "repo": "darrellpoe06/Kingdom-PWA-Node",
+      "pr": 3547,
+      "title": "The eight questions are answered on DR-2492, 2493, 2494 and 2496; the rule stays as it was",
+      "url": "https://github.com/darrellpoe06/Kingdom-PWA-Node/pull/3547",
+      "date": "2026-12-28T23:11:28Z",
+      "status": "merged"
+    },
+    {
+      "repo": "studioraz/magento2-admin-rtl",
+      "pr": 3,
+      "title": "chore(master): release 1.0.1",
+      "url": "https://github.com/studioraz/magento2-admin-rtl/pull/3",
+      "date": "2026-12-28T23:11:08Z",
+      "status": "merged"
+    },
+    {
+      "repo": "kitta81/stopwatch",
+      "pr": 42,
+      "title": "chore(main): release stopwatch 0.12.0",
+      "url": "https://github.com/kitta81/stopwatch/pull/42",
+      "date": "2026-12-28T23:10:11Z",
+      "status": "merged"
+    },
+    {
+      "repo": "kitta81/password-generator",
+      "pr": 53,
+      "title": "chore(main): release password-generator 0.14.0",
+      "url": "https://github.com/kitta81/password-generator/pull/53",
+      "date": "2026-12-28T23:10:05Z",
+      "status": "merged"
+    },
+    {
+      "repo": "Vinsmoke-Tech/dailyupdate",
+      "pr": 17290,
+      "title": "📌 Automated Daily Changelog",
+      "url": "https://github.com/Vinsmoke-Tech/dailyupdate/pull/17290",
+      "date": "2026-12-28T23:11:07Z",
+      "status": "merged"
+    },
+    {
+      "repo": "kitta81/discount-calculator",
+      "pr": 29,
+      "title": "chore(main): release discount-calculator 0.8.0",
+      "url": "https://github.com/kitta81/discount-calculator/pull/29",
+      "date": "2026-12-28T23:10:23Z",
+      "status": "merged"
+    },
+    {
+      "repo": "albertdugba/the-engineering-index",
+      "pr": 34,
+      "title": "Write-up: Together AI: How we manage the lifecycle of ZDR prompts",
+      "url": "https://github.com/albertdugba/the-engineering-index/pull/34",
+      "date": "2026-12-28T23:10:51Z",
+      "status": "merged"
+    },
+    {
+      "repo": "joseamaya/radar-dengue-peru",
+      "pr": 26,
+      "title": "chore(data): actualizar tablero de dengue",
+      "url": "https://github.com/joseamaya/radar-dengue-peru/pull/26",
+      "date": "2026-12-28T23:10:26Z",
+      "status": "merged"
+    },
+    {
+      "repo": "kitta81/character-counter-cli",
+      "pr": 40,
+      "title": "chore(main): release character-counter-cli 0.11.0",
+      "url": "https://github.com/kitta81/character-counter-cli/pull/40",
+      "date": "2026-12-28T23:10:14Z",
+      "status": "merged"
+    },
+    {
+      "repo": "kitta81/pomodoro-timer",
+      "pr": 82,
+      "title": "chore(main): release pomodoro-timer 0.16.0",
+      "url": "https://github.com/kitta81/pomodoro-timer/pull/82",
+      "date": "2026-12-28T23:09:52Z",
+      "status": "merged"
+    },
+    {
+      "repo": "albertdugba/the-engineering-index",
+      "pr": 38,
+      "title": "Weekly link check",
+      "url": "https://github.com/albertdugba/the-engineering-index/pull/38",
+      "date": "2026-12-28T23:10:08Z",
+      "status": "merged"
+    },
+    {
+      "repo": "koltregaskes/ai-resource-hub",
+      "pr": 385,
+      "title": "chore: refresh provider status",
+      "url": "https://github.com/koltregaskes/ai-resource-hub/pull/385",
+      "date": "2026-12-28T23:10:11Z",
+      "status": "merged"
+    },
+    {
+      "repo": "kitta81/countdown-timer",
+      "pr": 69,
+      "title": "chore(main): release countdown-timer 0.16.0",
+      "url": "https://github.com/kitta81/countdown-timer/pull/69",
+      "date": "2026-12-28T23:09:59Z",
+      "status": "merged"
+    },
+    {
+      "repo": "kitta81/omikuji",
+      "pr": 64,
+      "title": "chore(main): release omikuji 0.15.0",
+      "url": "https://github.com/kitta81/omikuji/pull/64",
+      "date": "2026-12-28T23:10:02Z",
+      "status": "merged"
+    },
+    {
+      "repo": "dkoshkin/simcaddie",
+      "pr": 45,
+      "title": "release(main):  v0.3.0",
+      "url": "https://github.com/dkoshkin/simcaddie/pull/45",
+      "date": "2026-12-28T23:10:03Z",
+      "status": "merged"
+    },
+    {
+      "repo": "kitta81/firefly-lights",
+      "pr": 69,
+      "title": "chore(main): release firefly-lights 0.15.0",
+      "url": "https://github.com/kitta81/firefly-lights/pull/69",
+      "date": "2026-12-28T23:09:55Z",
+      "status": "merged"
+    },
+    {
+      "repo": "AqueGen/LittleThings",
+      "pr": 78,
+      "title": "chore(main): release 0.24.0",
+      "url": "https://github.com/AqueGen/LittleThings/pull/78",
+      "date": "2026-12-28T23:09:19Z",
+      "status": "merged"
+    },
+    {
+      "repo": "abrnutritionpr-spec/ABR-Nutrition",
+      "pr": 5,
+      "title": "Borrador Blog Semanal (2026-12-28): Hipotiroidismo y Tiroides en Puerto Rico: Selenio y Nutrición",
+      "url": "https://github.com/abrnutritionpr-spec/ABR-Nutrition/pull/5",
+      "date": "2026-12-28T23:09:34Z",
+      "status": "merged"
+    },
+    {
+      "repo": "jm33-m0/emp3r0r",
+      "pr": 674,
+      "title": "chore(v5): release 5.18.4",
+      "url": "https://github.com/jm33-m0/emp3r0r/pull/674",
+      "date": "2026-12-28T23:09:17Z",
+      "status": "merged"
+    },
+    {
+      "repo": "kere-sifon/laptop-config",
+      "pr": 16,
+      "title": "Rotate patch rings (2026-12-28)",
+      "url": "https://github.com/kere-sifon/laptop-config/pull/16",
+      "date": "2026-12-28T23:09:23Z",
+      "status": "merged"
+    },
+    {
+      "repo": "Castro-Media/TopStoryReview.com",
+      "pr": 12065,
+      "title": "Automated data update",
+      "url": "https://github.com/Castro-Media/TopStoryReview.com/pull/12065",
+      "date": "2026-12-28T23:09:25Z",
       "status": "merged"
     }
   ]
